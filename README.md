@@ -7,6 +7,7 @@ Systems & Embedded Software Engineer (C++/Linux) focused on hardware performance
 
 - Moral support, Viettel Semiconductor
 - IC design student, FPT University
+- Founding Engineer, [Bravestep Labs](https://bravestep.ai)
 - Co-founder, [Science Lab](https://sciencelab.io.vn)
 - Teaching assistant, STEAM for Vietnam
 
